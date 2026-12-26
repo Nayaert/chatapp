@@ -1,5 +1,3 @@
-import os
-
 import httpx
 import streamlit as st
 
