@@ -50,6 +50,9 @@ jobs:
           DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
         run: docker push "$DOCKERHUB_USERNAME/chatapp:latest"
 
+      - name: Trigger Render deployment
+        run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
+
       - name: Log out of Docker Hub
         if: always()
         run: docker logout
