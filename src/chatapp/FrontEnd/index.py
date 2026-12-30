@@ -1,7 +1,7 @@
 import httpx
 import streamlit as st
 
-API_URL = "https://chatappb-hkg5.onrender.com/chat"
+API_URL = "https://backend05-zhdj.onrender.com/chat"
 API_TIMEOUT_SECONDS = 60
 
 
@@ -37,7 +37,7 @@ def error_message(error: Exception) -> str:
     return f"Error: {message}"
 
 st.title("Chat Application")
-st.caption("A simple chat demo")
+st.caption("A simple chat demo - Nayanika")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
